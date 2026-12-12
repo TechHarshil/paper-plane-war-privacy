@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Paper Plane War</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Patrick+Hand&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --paper-cream: #fbf7ec;
+      --ink-blue: #1d4ed8;
+      --ink-dark: #1e293b;
+      --ink-muted: #475569;
+      --line-blue: rgba(147, 197, 253, 0.55);
+      --margin-red: rgba(239, 68, 68, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--ink-dark);
+      background-color: var(--paper-cream);
+      background-image:
+        linear-gradient(90deg, transparent 46px, var(--margin-red) 46px, var(--margin-red) 48px, transparent 48px),
+        repeating-linear-gradient(to bottom,
+          transparent 0px,
+          transparent 31px,
+          var(--line-blue) 31px,
+          var(--line-blue) 32px);
+      min-height: 100vh;
+      padding: 28px 16px 48px;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .notebook-card {
+      background: #ffffff;
+      border: 2.5px solid var(--ink-dark);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 6px 6px 0 var(--ink-dark);
+    }
+
+    .header {
+      text-align: center;
+      padding-bottom: 18px;
+      border-bottom: 2px dashed #cbd5e1;
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #fef08a;
+      border: 1.8px solid var(--ink-dark);
+      color: var(--ink-dark);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: 'Patrick Hand', 'Inter', sans-serif;
+      font-size: 40px;
+      line-height: 1.05;
+      color: var(--ink-blue);
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    section {
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-family: 'Patrick Hand', 'Inter', sans-serif;
+      font-size: 24px;
+      color: var(--ink-blue);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #334155;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    li {
+      font-size: 14px;
+      color: #334155;
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: #fbf7ec;
+      border: 1.8px solid var(--ink-dark);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+    }
+
+    a {
+      color: var(--ink-blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 2px dashed #cbd5e1;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    @media (max-width: 520px) {
+      .notebook-card {
+        padding: 20px 16px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <article class="notebook-card">
+      <header class="header">
+        <div class="badge">Paper Plane War • Official Policy</div>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">
+          App Package: <strong>com.paperfire.planewar</strong> &bull; Effective Date: December 12, 2026
+        </p>
+      </header>
+
+      <section>
+        <h2>1. Introduction</h2>
+        <p>
+          Thank you for playing <strong>Paper Plane War</strong>. Your privacy is important to us. This Privacy Policy
+          explains what information is collected, how it is used, and the choices you have while playing the game on
+          Android.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Information We Collect &amp; Store</h2>
+        <p>Paper Plane War does not require account registration or a password to play. However, certain gameplay and
+          third-party service data may be processed:</p>
+        <ul>
+          <li><strong>Local Game Progress:</strong> Your unlocked pages, plane tiers, stars, workshop upgrades, audio
+            settings, and chosen Pilot Name are stored locally on your device.</li>
+          <li><strong>Global Leaderboard (Firebase Firestore):</strong> To display global rankings, we store an
+            anonymous device-generated Player ID, your chosen Pilot Name, Total Score, Highest Page, and Plane Level.
+          </li>
+          <li><strong>Help &amp; Support Messages:</strong> If you submit feedback or a bug report through the in-game
+            Support dialog, we store your message, Pilot Name, Player ID, app version, and highest page to review and
+            improve the game.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Third-Party Services</h2>
+        <p>The app uses trusted third-party services that may collect device identifiers or usage data according to
+          their own privacy policies:</p>
+        <ul>
+          <li>
+            <strong>Google AdMob:</strong> Displays Banner, Interstitial, Rewarded, and App Open ads. AdMob may use your
+            device's Advertising ID and approximate location/interaction data to serve and measure ads.
+            (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy
+              Policy</a>)
+          </li>
+          <li>
+            <strong>Firebase Cloud Firestore (Google):</strong> Used for remote app configuration, update notifications,
+            global leaderboard rankings, and support messages.
+            (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase
+              Privacy Information</a>)
+          </li>
+          <li>
+            <strong>Google Play Games Services (Optional):</strong> If you choose to sign in via <em>Cloud Save (Play
+              Games)</em> in Settings, your game progress is backed up to and restored from your Google Play Games Cloud
+            Save account.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Your Controls &amp; Data Deletion</h2>
+        <div class="highlight-box">
+          <p style="margin-bottom: 6px;"><strong>How to Delete Your Local Data:</strong></p>
+          <p style="margin-bottom: 0;">
+            Open <strong>Settings &rarr; Erase My Data</strong> inside Paper Plane War to immediately clear all locally
+            saved progress, stars, upgrades, and preferences from your device. You can also reset your Advertising ID or
+            opt out of personalized ads in your Android device settings.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Paper Plane War is intended for a general audience (ages 13 and older). We do not knowingly collect personal
+          contact information from children under 13. If you believe a child has submitted personal information via
+          Support, please contact us so we can delete it promptly.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an
+          updated effective date.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions, feedback, or data-deletion requests, you can reach us through the in-game
+          <strong>Settings &rarr; Help &amp; Support</strong> option or by email at
+          <a href="mailto:code.harshil@gmail.com">code.harshil@gmail.com</a>.
+        </p>
+      </section>
+
+      <footer class="footer">
+        &copy; 2026 Paper Plane War &bull; Fold your plane. Defend the notebook.
+      </footer>
+    </article>
+  </main>
+</body>
+
+</html>
